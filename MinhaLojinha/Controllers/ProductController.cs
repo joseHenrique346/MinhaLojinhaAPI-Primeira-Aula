@@ -35,7 +35,7 @@ public class ProductController : ControllerBase
         return BadRequest();
     }
 
-    [HttpPost("Update")]
+    [HttpPut("Update")]
     public ActionResult<Product> Update(Product product)
     {
         if (product != null)
